@@ -22,7 +22,7 @@
     <color name="row_alt">@color/charcoal_surface</color>
     <color name="badge_open">@color/charcoal_error</color>
     <color name="signal_strong">@color/charcoal_success</color>
-    <color name="signal_good">@color/charcoal_success</color>
+    <color name="signal_good">#98CAFF</color>
     <color name="signal_fair">@color/charcoal_warning</color>
     <color name="signal_weak">@color/charcoal_error</color>
     <color name="favorite">@color/charcoal_warning</color>

@@ -9,8 +9,10 @@ mode preference defaults to dark. Existing stored mode/accent choices remain
 stored, and the optional green highlight is retained. No Java/Kotlin framework,
 Gradle plugin or replacement interface is introduced.
 
-Signal and open-network indicators retain their meanings with the common
-success/warning/error colors. The pale error badge uses dark foreground for
+Three bars use pale blue and four bars use the shared success green. The
+adapter binds both the signal label and the icon tint. SignalRowTest binds
+adjacent rows at the -56/-55 dBm boundary and recycles the stronger row under
+both resource modes and both themes on Robolectric API 29 and 34. The pale error badge uses dark foreground for
 legibility. Lists, scans, location permissions, favorites, sorting, copying,
 export, stored scan data and package/version are unchanged.
 
